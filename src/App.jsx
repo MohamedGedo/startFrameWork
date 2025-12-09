@@ -5,7 +5,7 @@ import "./App.css";
 import Layout from "./Comp/Layout/Layout";
 import Home from "./Comp/Home/Home";
 import About from "./Comp/About/About";
-import Protofolio from "./Comp/Protofolio/protofolio";
+import Protofolio from "./Comp/Protofolio/Protofolio";
 import Contact from "./Comp/Contact/Contact";
 import NotFound from "./Comp/NotFound/NotFound";
 

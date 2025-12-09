@@ -1,0 +1,36 @@
+:root {
+  --main-color: #1abc9c;
+  --second-color: #2C3E50;
+  --font-fam: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.navBackground,
+.footBackground {
+  background-color: var(--second-color) !important;
+}
+.mainBackground {
+  background-color: var(--main-color) !important;
+  /* height: 100vh; */
+}
+
+.font {
+  font-family: var(--font-fam) !important;
+font-weight: 700;
+}
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show{
+    background-color:var(--main-color);
+    border-radius:8px;
+}
+.title {
+  font-size: 37px;
+}
+.line{
+    height: 4px;
+    width: 80px;
+    background-color: white;
+}
+.form-control:focus{
+    box-shadow: none;
+}

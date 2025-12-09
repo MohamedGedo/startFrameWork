@@ -1,0 +1,23 @@
+.text_title {
+  color: var(--second-color);
+}
+.line_color {
+  background-color: var(--second-color);
+}
+
+.overlay {
+  background-color: var(--main-color);
+  border-radius: 8px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+.imggroup:hover .overlay {
+  opacity: 0.8;
+}
+.slider {
+  /* position: fixed; */
+  background-color:rgba(13, 110, 253,0.25);
+  inset: 0;
+}
+

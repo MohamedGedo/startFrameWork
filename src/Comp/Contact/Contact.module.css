@@ -1,0 +1,11 @@
+.text_title {
+  color: var(--second-color);
+}
+.line_color {
+  background-color: var(--second-color);
+}
+.submitBtn {
+  background-color: var(--main-color) !important;
+  border-radius: 8px;
+}
+
